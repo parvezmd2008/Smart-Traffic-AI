@@ -4,6 +4,8 @@
 
 **Status:** Architecture and planning stage · No trained model or live traffic controller is included yet.
 
+[Editable workflow](docs/Smart_Traffic_AI_Workflow.drawio) · [Implementation roadmap](docs/ROADMAP.md) · [Evaluation plan](#evaluation-plan)
+
 ## Overview
 
 Smart Traffic AI proposes an end-to-end system that combines vehicle detection, congestion forecasting, and adaptive signal optimization. The objective is to reduce waiting times and congestion while maintaining safe signal operation.
@@ -37,7 +39,7 @@ flowchart TD
     class Q,U gate
 ```
 
-[Open the editable Draw.io workflow](Smart_Traffic_AI_Workflow.drawio) · [Implementation roadmap](docs/ROADMAP.md)
+[Open the editable Draw.io workflow](docs/Smart_Traffic_AI_Workflow.drawio) · [Implementation roadmap](docs/ROADMAP.md)
 
 ## AI project lifecycle
 
@@ -78,10 +80,10 @@ No measured performance results are claimed at this stage.
 
 ```text
 Smart-Traffic-AI/
-├── Smart_Traffic_AI_Workflow.drawio
 ├── README.md
 └── docs/
-    └── ROADMAP.md
+    ├── ROADMAP.md
+    └── Smart_Traffic_AI_Workflow.drawio
 ```
 
 ## View or edit the workflow
